@@ -17,7 +17,7 @@ from calibrator_validation.inputs import read_file, read_json
 from calibrator_validation.report import Finding, Refusal, Report
 from calibrator_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "282a9080992353c4d6217eb225723fe66fe4ccdf3f7902d04950c024779c6952"
+POLICY_SHA256 = "9ef7a9ded30e5a8c6ae0a651c56ca243b2c59646d3e65efa8b8a57d730532f39"
 
 
 def _mapping(value: object) -> dict[str, object]:
