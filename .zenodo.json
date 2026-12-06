@@ -1,5 +1,5 @@
 {
-  "title": "SPIKE-CALIBRATOR",
+  "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Spike Calibrator",
   "upload_type": "software",
   "description": "Local repository validation tooling and architecture for measuring spiking-classifier confidence across declared shifts and placements. No calibration runtime, domain qualification or release is declared.",
   "creators": [
