@@ -20,7 +20,7 @@
     "design_baseline": "3.13",
     "actual_version": "3.13.16",
     "supported_range": ">=3.13.16,<3.14",
-    "development_lock_sha256": "58455dd3c726780876ad072db9d6e3989e01fe813ea451a1b7c7d3da535eda76"
+    "development_lock_sha256": "9f9917523c21e5016e10e511b406823e65349614d83dc25c381a3ed1726f8ab6"
   },
   "domain_runtime_dependencies": []
 }
