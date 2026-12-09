@@ -20,6 +20,7 @@ SPIKE-CALIBRATOR — repository governance and provenance
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/spike-calibrator)](https://api.reuse.software/info/github.com/anulum/spike-calibrator)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17707/badge)](https://www.bestpractices.dev/projects/17707)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24993105.svg)](https://doi.org/10.5281/zenodo.24993105)
 
 SPIKE-CALIBRATOR defines a boundary for measuring spiking-classifier confidence across declared shifts and placements, with explicit scoring and deployment policies. The current implementation provides repository validation tooling. Model evaluation, calibration curves, placement drift, sealed reports and deployment gates remain planned; no calibration runtime or qualified scientific capability is installed.
 
@@ -52,7 +53,7 @@ The planned design acknowledges [Guo et al.](https://proceedings.mlr.press/v70/g
 
 ## Licence and contact
 
-AGPL-3.0-or-later applies; see [LICENSE](LICENSE) and [NOTICE](NOTICE.md). Commercial licensing is available through [ANULUM](https://www.anulum.li), protoscience@anulum.li. No hosted repository, deployment, release, badge, DOI or certification is asserted by this local source tree.
+AGPL-3.0-or-later applies; see [LICENSE](LICENSE) and [NOTICE](NOTICE.md). Commercial licensing is available through [ANULUM](https://www.anulum.li), protoscience@anulum.li. No hosted repository, deployment or certification is asserted by this local source tree.
 
 <!-- standards:start -->
 <!-- tier0v2:hand-written pending-regeneration -->
