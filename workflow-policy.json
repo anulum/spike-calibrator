@@ -195,17 +195,17 @@
     }
   ],
   "workflow_sha256": {
-    "ci.yml": "c0bc0ad070cf29b94228da185e99d6fa823ea26718baab0898495bc49789f5a9",
-    "codeql.yml": "c8a4f6708cf1e137122a41f92261a16bf9699459e9a1b5b4808a17a904397488",
+    "ci.yml": "0bb50ffee735c717dc15eacb9b8c84b917c664e6b7c2be900dd42a4a0dd79f04",
+    "codeql.yml": "e0a89ba9404f0dc2390c9d1d3983e3c121ec7cb10226415a9e19b1b4813b58b1",
     "docs.yml": "e5819c1a2f5a315ce9f81e5bb7caf93d6d32d3f182c5a04477ff6043c0c6d499",
     "pre-commit.yml": "8781496fe8874ba16cb875b61328f7671aff21a7cf1fbcd840eaf5125771030c",
     "quality.yml": "ecfdeb32a74d0fc7a1c2514c95756c390066037ec6131c8ca8a86a67359dd37e",
     "sbom.yml": "29a3109fdcb6c2cd81ef3c054b14798f89a178f22e438a17b75601b4f8da4130",
     "scorecard.yml": "fd22416376aa4025745982a9f697874fb2f963bd4984c89e9e23a67af369701b",
-    "security-audit.yml": "8a875a5bbb946ed8b887618571303d41ccbe334629d411e1603cfeb3c10d4a2b",
+    "security-audit.yml": "23981d49203501f189fe4d7aba471f4301ae909d7007c4d02e51d560fda3bae7",
     "tests.yml": "9de0c0afaad59790ac683e2e4473253b2d1a8c8d1127ebbc653e944fb0037607"
   },
-  "provenance_sha256": "07caf3d9e6101b5bda09b3f9db33d7ccd1d8b533ca0fcf683ec6790d9c8030ec",
+  "provenance_sha256": "044e2a0dff205017a5bdd13b64b5221af3b5febe4abb637efd5140812237fce1",
   "category_members": {
     "quality": [
       "quality_main",

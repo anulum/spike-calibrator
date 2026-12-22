@@ -17,7 +17,7 @@ from calibrator_validation.inputs import read_file, read_json
 from calibrator_validation.report import Finding, Refusal, Report
 from calibrator_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "d6dba95f3f9bf41d3dd7efc467dcd116e4e4abd545981e8f15d58b50af0fd019"
+POLICY_SHA256 = "0516c0469221db11dcc732fe6590303822a6a0694110d0a0c5feb752f4196a1e"
 UPLOAD_PAGES = "actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf"
 DEPLOY_PAGES = "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346"
 #: The one job that publishes, exactly as reviewed: after the required gate, for a push to main only.
