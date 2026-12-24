@@ -17,7 +17,7 @@ from calibrator_validation.inputs import read_file, read_json
 from calibrator_validation.report import Finding, Refusal, Report
 
 # Reviewed independently of the descriptor. Policy updates require code review.
-SCHEMA_SHA256 = "661afeb6b1198149ab5679f28e52118b0c74e7f78c0180653030d10f6b8413dd"
+SCHEMA_SHA256 = "7ce4c78d7e31475361cfc09a199bef5b86812b83cbc9502bab2c63c32488fe18"
 SCHEMA_PATH = "schemas/repository-domain.schema.json"
 METADATA_PATH = "repository-domain.json"
 
