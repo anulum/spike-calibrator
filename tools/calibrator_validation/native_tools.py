@@ -16,7 +16,7 @@ from typing import cast
 from calibrator_validation.inputs import read_file, read_json
 from calibrator_validation.report import Finding, Refusal
 
-MAKEFILE_SHA256 = "80a84f5079cb54128b0745925045b4f9f7b0fc54a42a0b9067eb354ec0e6a465"
+MAKEFILE_SHA256 = "48672a05d308b6a9ad6fc343207da9c4f82fe7c0fe72e9cb7319253efd97d381"
 PROVENANCE_SHA256 = "42ce7aa843da79b2e7b2268d3fa93fbc1925ee6e87267e75aeca805c8f1b157a"
 
 
